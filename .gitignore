@@ -1,0 +1,11 @@
+build/
+*.vcd
+*.tmp
+*.log
+obj_dir/
+__pycache__/
+*.pyc
+docs/
+layout/
+syn/
+rf/sim/
